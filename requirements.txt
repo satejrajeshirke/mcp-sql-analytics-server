@@ -1,0 +1,4 @@
+# Core package uses Python 3.10+ standard library (sqlite3).
+# Optional for MCP stdio/SSE transport:
+# mcp>=1.0.0
+pytest>=8.0.0
